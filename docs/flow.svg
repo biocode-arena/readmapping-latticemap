@@ -95,8 +95,8 @@
 <rect x="16" y="1299" width="448" height="89" fill="#ffffff" stroke="#c3ccd2" rx="6" stroke-dasharray="4 3"/>
 <text x="28" y="1318.96" font-size="11" fill="#56657a" font-weight="600">If ONT or HiFi</text>
 <text x="28" y="1341.04" font-size="14" fill="#202c3a" font-weight="600">Choose long-read mappings</text>
-<text x="28" y="1361.32" font-size="12" fill="#56657a">Select top hit/span rank without alignment; accept span ≥18 % or rank</text>
-<text x="28" y="1376.32" font-size="12" fill="#56657a">≥12; set margin/span MAPQ ≤60.</text>
+<text x="28" y="1361.32" font-size="12" fill="#56657a">Select top hit/span rank without alignment; accept span ≥18 % of read</text>
+<text x="28" y="1376.32" font-size="12" fill="#56657a">or rank ≥12; set margin/span MAPQ ≤60.</text>
 </g>
 <g data-stage="write">
 <rect x="16" y="1412" width="448" height="68" fill="#ffffff" stroke="#c3ccd2" rx="6"/>

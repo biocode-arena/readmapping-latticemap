@@ -590,7 +590,7 @@
     {
       "id": "long_mapping",
       "title": "Choose long-read mappings",
-      "detail": "Select top hit/span rank without alignment; accept span ≥18 % or rank ≥12; set margin/span MAPQ ≤60.",
+      "detail": "Select top hit/span rank without alignment; accept span ≥18 % of read or rank ≥12; set margin/span MAPQ ≤60.",
       "methods": [],
       "condition": "If ONT or HiFi",
       "drops": null,
